@@ -1,0 +1,54 @@
+// Everything on the profile that is written by hand. The numbers come from data/stats.json.
+export default {
+  user: 'john-smilga', // the GitHub handle
+  name: 'Yanis Smilga',
+  initials: 'YS',
+  codeName: 'developer', // the variable name in the intro code
+  fileName: 'yanis-smilga.ts', // the editor tab
+  path: '~/yanis-smilga', // top right of the title bar
+  badgeLabel: '@yanis-smilga', // under the initials badge
+
+  // The hero card, shown as a small TypeScript object. Keys show in this order.
+  intro: {
+    role: 'Senior Software Developer',
+    builds: 'from shelf price to promo: software for grocers',
+    learnsInPublic: 'as Coding Addict',
+    location: 'Nashville, TN',
+  },
+
+  // The row of buttons under the hero card (up to five fit one row).
+  links: [
+    { id: 'website', label: 'WEBSITE', url: 'https://www.johnsmilga.com' },
+    { id: 'youtube', label: 'YOUTUBE', url: 'https://www.youtube.com/@CodingAddict' },
+    { id: 'linkedin', label: 'LINKEDIN', url: 'https://www.linkedin.com/in/john-smilga-659100177/' },
+  ],
+
+  // The day-job card: private work, described in general terms only. Folder names are jokes on purpose.
+  work: [
+    { dir: 'price-check-aisle-5/', what: 'tracks the market and competitors, suggests prices' },
+    { dir: 'deal-with-it/', what: 'promotion planner for weekly deals' },
+    { dir: 'lettuce-talk/', what: 'CRM for retail sales teams' },
+    { dir: 'back-room/', what: 'auth, hosted login and a shared nav for every app' },
+  ],
+
+  // Public side projects. Each one gets a card; the section is hidden while empty.
+  building: [],
+
+  // One-line descriptions for the most-starred repos (GitHub has none for them).
+  repoDescriptions: {
+    'react-projects': 'React projects from my React course',
+    'javascript-basic-projects': 'Vanilla JavaScript projects from my JavaScript course',
+    'node-express-course': 'Node and Express tutorial and projects',
+    'react-course-v3': 'Content and projects for my React course',
+    'react-advanced-2020': 'Advanced React: hooks and the projects that go with them',
+    'VS-CODE-SETUP': 'The VS Code extensions and settings I use',
+  },
+
+  stack: [
+    { key: 'frontend', items: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'TanStack Query', 'AG Grid'] },
+    { key: 'backend', items: ['Node.js', 'Express', 'PostgreSQL', 'Drizzle', 'Zod'] },
+    { key: 'testing', items: ['Vitest', 'Jest', 'Playwright', 'Testing Library'] },
+    { key: 'infra', items: ['Turborepo', 'Docker', 'AWS CDK', 'Railway', 'Neon'] },
+    { key: 'ai', items: ['Claude Code', 'Codex'] },
+  ],
+};

@@ -1,0 +1,50 @@
+{
+  "fetchedAt": "2026-12-11T17:10:00.980Z",
+  "followers": 20716,
+  "publicRepos": 260,
+  "totalStars": 23679,
+  "topRepos": [
+    {
+      "name": "react-projects",
+      "url": "https://github.com/john-smilga/react-projects",
+      "stars": 5130,
+      "language": "CSS",
+      "description": null
+    },
+    {
+      "name": "javascript-basic-projects",
+      "url": "https://github.com/john-smilga/javascript-basic-projects",
+      "stars": 3933,
+      "language": "CSS",
+      "description": null
+    },
+    {
+      "name": "node-express-course",
+      "url": "https://github.com/john-smilga/node-express-course",
+      "stars": 3862,
+      "language": "JavaScript",
+      "description": null
+    },
+    {
+      "name": "react-course-v3",
+      "url": "https://github.com/john-smilga/react-course-v3",
+      "stars": 1935,
+      "language": "TypeScript",
+      "description": null
+    },
+    {
+      "name": "react-advanced-2020",
+      "url": "https://github.com/john-smilga/react-advanced-2020",
+      "stars": 872,
+      "language": "JavaScript",
+      "description": null
+    },
+    {
+      "name": "VS-CODE-SETUP",
+      "url": "https://github.com/john-smilga/VS-CODE-SETUP",
+      "stars": 601,
+      "language": null,
+      "description": null
+    }
+  ]
+}
