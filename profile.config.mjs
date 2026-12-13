@@ -20,7 +20,7 @@ export default {
   links: [
     { id: 'website', label: 'WEBSITE', url: 'https://www.johnsmilga.com' },
     { id: 'youtube', label: 'YOUTUBE', url: 'https://www.youtube.com/@CodingAddict' },
-    { id: 'linkedin', label: 'LINKEDIN', url: 'https://www.linkedin.com/in/john-smilga-659100177/' },
+    { id: 'linkedin', label: 'LINKEDIN', url: 'https://www.linkedin.com/in/yanis-smilga-659100177/' },
   ],
 
   // The day-job card: private work, described in general terms only. Folder names are jokes on purpose.
