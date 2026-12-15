@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="140" viewBox="0 0 410 140" font-family="'JetBrains Mono','SF Mono',SFMono-Regular,ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="running-farm-animals-svg: A cow and a pig that run, brake and breathe. One SVG outline each, no animation library">
+<title>running-farm-animals-svg: A cow and a pig that run, brake and breathe. One SVG outline each, no animation library</title>
+<rect width="410" height="140" fill="#0f141c"/>
+<rect x="12.5" y="10.5" width="385" height="119" rx="8" fill="none" stroke="#232b37"/>
+<text x="28" y="40" font-size="15" font-weight="700" fill="#e6edf3">running-farm-animals-svg</text><text x="28" y="68" font-size="13" fill="#8b949e">A cow and a pig that run, brake and breathe.</text><text x="28" y="88" font-size="13" fill="#8b949e">One SVG outline each, no animation library</text><circle cx="32" cy="109" r="4" fill="#4a525e"/>
+<text x="43" y="113" font-size="12" fill="#4a525e">TypeScript</text>
+</svg>

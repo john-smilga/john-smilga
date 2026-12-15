@@ -32,7 +32,14 @@ export default {
   ],
 
   // Public side projects. Each one gets a card; the section is hidden while empty.
-  building: [],
+  building: [
+    {
+      name: 'running-farm-animals-svg',
+      url: 'https://github.com/john-smilga/running-farm-animals-svg',
+      description: 'A cow and a pig that run, brake and breathe. One SVG outline each, no animation library',
+      language: 'TypeScript',
+    },
+  ],
 
   // One-line descriptions for the most-starred repos (GitHub has none for them).
   repoDescriptions: {
