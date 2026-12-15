@@ -39,6 +39,12 @@ export default {
       description: 'A cow and a pig that run, brake and breathe. One SVG outline each, no animation library',
       language: 'TypeScript',
     },
+    {
+      name: 'live demo',
+      url: 'https://running-farm-animals.netlify.app/',
+      description: 'Watch the cow and the pig run in your browser',
+      language: 'Netlify',
+    },
   ],
 
   // One-line descriptions for the most-starred repos (GitHub has none for them).
