@@ -1,20 +1,20 @@
 {
-  "fetchedAt": "2026-12-11T17:10:35.993Z",
-  "followers": 20716,
+  "fetchedAt": "2026-12-15T08:58:16.461Z",
+  "followers": 20718,
   "publicRepos": 260,
-  "totalStars": 23679,
+  "totalStars": 23673,
   "topRepos": [
     {
       "name": "react-projects",
       "url": "https://github.com/john-smilga/react-projects",
-      "stars": 5130,
+      "stars": 5129,
       "language": "CSS",
       "description": null
     },
     {
       "name": "javascript-basic-projects",
       "url": "https://github.com/john-smilga/javascript-basic-projects",
-      "stars": 3933,
+      "stars": 3930,
       "language": "CSS",
       "description": null
     },
@@ -35,7 +35,7 @@
     {
       "name": "react-advanced-2020",
       "url": "https://github.com/john-smilga/react-advanced-2020",
-      "stars": 872,
+      "stars": 871,
       "language": "JavaScript",
       "description": null
     },
