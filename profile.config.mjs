@@ -18,7 +18,7 @@ export default {
 
   // The row of buttons under the hero card (up to five fit one row).
   links: [
-    { id: 'website', label: 'WEBSITE', url: 'https://www.johnsmilga.com' },
+    { id: 'website', label: 'WEBSITE', url: 'https://codingaddict.dev' },
     { id: 'youtube', label: 'YOUTUBE', url: 'https://www.youtube.com/@CodingAddict' },
     { id: 'linkedin', label: 'LINKEDIN', url: 'https://www.linkedin.com/in/yanis-smilga-659100177/' },
   ],
