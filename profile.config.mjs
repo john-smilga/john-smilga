@@ -10,7 +10,7 @@ export default {
 
   // The hero card, shown as a small TypeScript object. Keys show in this order.
   intro: {
-    role: 'Senior Software Developer',
+    role: 'Senior Full Stack Developer',
     builds: 'from shelf price to promo: software for grocers',
     learnsInPublic: 'as Coding Addict',
     location: 'Nashville, TN',
