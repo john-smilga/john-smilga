@@ -13,7 +13,7 @@ export default {
     role: 'Senior Full Stack Developer',
     builds: 'from shelf price to promo: software for grocers',
     learnsInPublic: 'as Coding Addict',
-    location: 'Nashville, TN',
+    location: 'Nashville Metropolitan Area',
   },
 
   // The row of buttons under the hero card (up to five fit one row).

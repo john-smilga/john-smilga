@@ -1,6 +1,6 @@
 <!-- Built by tools/render.mjs from profile.config.mjs and data/stats.json. Edit those, not this file. -->
 <div align="center">
-<img src="./assets/header.svg" alt="Yanis Smilga. role: Senior Full Stack Developer. builds: from shelf price to promo: software for grocers. learns in public: as Coding Addict. location: Nashville, TN." width="100%" align="top">
+<img src="./assets/header.svg" alt="Yanis Smilga. role: Senior Full Stack Developer. builds: from shelf price to promo: software for grocers. learns in public: as Coding Addict. location: Nashville Metropolitan Area." width="100%" align="top">
 <img src="./assets/links-gutter.svg" alt="" width="6.8181%" align="top"><a href="https://www.johnsmilga.com"><img src="./assets/link-website.svg" alt="WEBSITE" width="31.0606%" align="top"></a><a href="https://www.youtube.com/@CodingAddict"><img src="./assets/link-youtube.svg" alt="YOUTUBE" width="31.0606%" align="top"></a><a href="https://www.linkedin.com/in/yanis-smilga-659100177/"><img src="./assets/link-linkedin.svg" alt="LINKEDIN" width="31.0606%" align="top"></a>
 <img src="./assets/stats.svg" alt="GitHub stats: 20,718 followers, 23,673 stars, 260 public repos, top repo react-projects with 5,129 stars." width="100%" align="top">
 <img src="./assets/work.svg" alt="Day job: price-check-aisle-5 (tracks the market and competitors, suggests prices); deal-with-it (promotion planner for weekly deals); lettuce-talk (CRM for retail sales teams); back-room (auth, hosted login and a shared nav for every app)." width="100%" align="top">
