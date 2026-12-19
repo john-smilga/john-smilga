@@ -75,9 +75,9 @@ export default {
 
   stack: [
     { key: 'frontend', items: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'TanStack Query', 'AG Grid'] },
-    { key: 'backend', items: ['Node.js', 'Express', 'PostgreSQL', 'Drizzle', 'Zod'] },
+    { key: 'backend', items: ['Node.js', 'Express', 'GraphQL', 'PostgreSQL', 'Neon', 'Drizzle', 'Redis', 'Kafka', 'Zod'] },
     { key: 'testing', items: ['Vitest', 'Jest', 'Playwright', 'Testing Library'] },
-    { key: 'infra', items: ['AWS', 'AWS CDK', 'Turborepo', 'Railway', 'Neon', 'PostHog'] },
+    { key: 'infra', items: ['AWS', 'Terraform', 'Pulumi', 'AWS CDK', 'Docker', 'Turborepo', 'Railway', 'PostHog'] },
     { key: 'ai', items: ['Claude Code', 'Codex'] },
   ],
 };
