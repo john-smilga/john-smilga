@@ -334,6 +334,7 @@ add(headerStrip());
 const linkLines = 2;
 row('links', linkLines, config.links.map((l) => linkCell(l, (W - G) / config.links.length, linkLines)));
 add(statsStrip());
+if (config.main.length) repoSection('main', 'main project', 'live on AWS', config.main);
 add(workStrip());
 if (config.building.length) repoSection('building', 'side projects', 'built in public', config.building);
 repoSection('repos', 'most-starred repos', 'updated weekly', stats.topRepos);

@@ -31,6 +31,22 @@ export default {
     { dir: 'back-room/', what: 'auth, hosted login and a shared nav for every app' },
   ],
 
+  // The main project: its own section above the day-job card.
+  main: [
+    {
+      name: 'rainy-day-insurance-platform',
+      url: 'https://github.com/john-smilga/rainy-day-insurance-platform',
+      description: 'React app and Express API on ECS Fargate, with all infrastructure in Terraform',
+      language: 'TypeScript · Terraform · AWS',
+    },
+    {
+      name: 'live site',
+      url: 'https://rainydayplatform.com',
+      description: 'The web app and the API on one address, served through CloudFront',
+      language: 'AWS',
+    },
+  ],
+
   // Public side projects. Each one gets a card; the section is hidden while empty.
   building: [
     {
